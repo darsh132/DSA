@@ -1,28 +1,34 @@
 public class Solution {
     public IList<IList<int>> CombinationSum(int[] candidates, int target) {
-        var result = new List<IList<int>>();
+        IList<IList<int>> results = new List<IList<int>>();
         Array.Sort(candidates);
-        Backtrack(candidates, target, 0, new List<int>(), result);
-        return result;
+        Backtrack(candidates, target, 0, new List<int>(), results);
+        return results;
     }
 
-    private void Backtrack(int[] candidates, int remain, int start, List<int> current, IList<IList<int>> result)  {
-        if(remain == 0) {
-            result.Add(new List<int>(current));
-            return;
-        }
-
-        for(int i = start; i < candidates.Length; i++) {
-            // Prune the branch since candidates is sorted
-            if(candidates[i] > remain) {
-                break;
+    private void Backtrack(
+        int[] candidates,
+        int remaining,
+        int startIndex,
+        List<int> current,
+        IList<IList<int>> results) {
+            if(remaining == 0) {
+                results.Add(new List<int>(current));
+                return;
             }
 
-            current.Add(candidates[i]);
-            // Pass 'i' instead 'i + 1' to allow reusing the same element
-            Backtrack(candidates, remain - candidates[i], i, current, result);
-            current.RemoveAt(current.Count - 1);
-        }
+            for(int i = startIndex; i < candidates.Length; i++) {
+                int val = candidates[i];
 
-    }
+                // Because candidates is sorted, no later element can fit
+                if(val > remaining) {
+                    break;
+                }
+
+                current.Add(val);
+                // Pass 'i' (not 'i + 1') because the same candidate can be reused.
+                Backtrack(candidates, remaining - val, i, current, results);
+                current.RemoveAt(current.Count - 1);
+            }
+        }
 }
