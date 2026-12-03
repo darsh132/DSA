@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/darsh132/DSA/tree/master/1872-stone-game-viii) |
 | [1929-concatenation-of-array](https://github.com/darsh132/DSA/tree/master/1929-concatenation-of-array) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/darsh132/DSA/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2438-range-product-queries-of-powers](https://github.com/darsh132/DSA/tree/master/2438-range-product-queries-of-powers) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/darsh132/DSA/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/darsh132/DSA/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2540-minimum-common-value](https://github.com/darsh132/DSA/tree/master/2540-minimum-common-value) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/darsh132/DSA/tree/master/0238-product-of-array-except-self) |
 | [1480-running-sum-of-1d-array](https://github.com/darsh132/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1872-stone-game-viii](https://github.com/darsh132/DSA/tree/master/1872-stone-game-viii) |
+| [2438-range-product-queries-of-powers](https://github.com/darsh132/DSA/tree/master/2438-range-product-queries-of-powers) |
 | [3904-smallest-stable-index-ii](https://github.com/darsh132/DSA/tree/master/3904-smallest-stable-index-ii) |
 ## Dynamic Programming
 |  |
@@ -355,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/darsh132/DSA/tree/master/0136-single-number) |
 | [1009-complement-of-base-10-integer](https://github.com/darsh132/DSA/tree/master/1009-complement-of-base-10-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/darsh132/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2438-range-product-queries-of-powers](https://github.com/darsh132/DSA/tree/master/2438-range-product-queries-of-powers) |
 ## Queue
 |  |
 | ------- |
